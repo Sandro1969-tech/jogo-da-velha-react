@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Sandro1969-tech/jogo-da-velha-react/static/css/main.34e015c0.css",
+    "main.js": "/Sandro1969-tech/jogo-da-velha-react/static/js/main.096df9ee.js",
+    "static/js/453.256fb867.chunk.js": "/Sandro1969-tech/jogo-da-velha-react/static/js/453.256fb867.chunk.js",
+    "index.html": "/Sandro1969-tech/jogo-da-velha-react/index.html",
+    "main.34e015c0.css.map": "/Sandro1969-tech/jogo-da-velha-react/static/css/main.34e015c0.css.map",
+    "main.096df9ee.js.map": "/Sandro1969-tech/jogo-da-velha-react/static/js/main.096df9ee.js.map",
+    "453.256fb867.chunk.js.map": "/Sandro1969-tech/jogo-da-velha-react/static/js/453.256fb867.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.34e015c0.css",
+    "static/js/main.096df9ee.js"
+  ]
+}
